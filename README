@@ -1,0 +1,31 @@
+Best DJ: House Music Mixer
+
+Best DJ is an intelligent DJ system specializing in house music. It analyzes tracks in real time, automatically matches beats, and blends songs together seamlessly to create mixes suitable for live sets, streaming, or personal listening.
+
+Installation
+
+Clone Repository
+
+git clone https://github.com/your-username/ai-dj-house-music-mixer.git
+cd ai-dj-house-music-mixer
+
+Create Virtual Environment
+
+python3 -m venv venv
+source venv/bin/activate
+
+Install Dependencies
+
+pip install -r requirements.txt
+
+Install System Tools
+
+FFmpeg
+
+SoX
+
+Configure
+
+Copy .env.example to .env
+
+Set API keys (e.g., SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET) if using streaming APIs
